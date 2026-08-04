@@ -145,7 +145,10 @@
   .inprep .lbl{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
   .inprep .row{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink-soft);padding:7px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .inprep .row b{color:var(--ink);font-weight:600}
-  .inprep .st{font-style:italic;color:var(--accent);font-size:.95rem}
+  .inprep .st{font-style:italic;color:var(--accent);font-size:.95rem;white-space:nowrap}
+  .inprep .aut{display:block;font-family:'Outfit',sans-serif;font-size:.86rem;line-height:1.6;color:var(--muted);margin-top:5px}
+  .inprep .aut b{color:var(--ink-soft);font-weight:500}
+  .inprep .row>span:first-child{flex:1;min-width:260px}
 
   .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
   @media(max-width:760px){.skills-grid{grid-template-columns:1fr}}
@@ -209,10 +212,10 @@
     <div class="brand">Jerin Anan Proma</div>
     <nav class="nav">
       <a href="#about">About</a>
-      <a href="#work">Work</a>
       <a href="#experience">Experience</a>
+      <a href="#research">Publications</a>
       <a href="#awards">Awards</a>
-      <a href="#research">Research</a>
+      <a href="#work">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -238,7 +241,7 @@
       <div class="about reveal">
         <p class="drop">I'm a Computer Science and Engineering graduate from East West University, where I graduated <strong>Summa Cum Laude</strong> with a CGPA of 3.98/4.00 and spent two years as a Teaching Assistant across 8+ courses.</p>
         <p>My work lives at the meeting point of <strong>research and engineering</strong> — I design and fine-tune deep learning models, from transformers and Graph Neural Networks to multimodal and medical-imaging systems, and I take them all the way to production as deployed services.</p>
-        <p>I published my first paper at <strong>ACM NSysS 2025</strong>, and I'm preparing two more — work that spans affective computing and explainable medical AI.</p>
+        <p>I published my first paper at <strong>ACM NSysS 2025</strong>, have a second accepted at <strong>ICDMIS 2026</strong> (Springer LNNS), and a third under review at <strong>PLOS ONE</strong> — work that spans affective computing and explainable medical AI.</p>
       </div>
       <div class="meta-card reveal">
         <h4>At a Glance</h4>
@@ -288,15 +291,115 @@
     </div>
     <div class="note reveal">
       <span class="lbl">Beyond the Code</span>
-      <p>When I'm not writing code or reading papers, I'm reading books or planning my next trip. Hermione Granger is my favourite — I've always admired someone who reads everything first and figures out the rest later.</p>
+      <p>When I'm not writing code or reading papers, I'm reading books or planning my next trip. Hermione Granger from Harry Potter is my favourite — I've always admired someone who reads everything first and figures out the rest later.</p>
       <span class="shera">&#10087; Shera Pathok — Best Reader</span>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-label"><span class="no">02</span><span class="ln"></span><span class="tag">Where I've Been</span></div>
+    <h2 class="sec-title">Experience</h2>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-head">
+          <h3>East West University</h3>
+          <span class="when">Jan 2024 — Dec 2025</span>
+        </div>
+        <div class="tl-role">Undergraduate Teaching Assistant</div>
+        <ul>
+          <li>Supported <strong>8+ courses</strong> (including Data Mining, Probability &amp; Statistics, and OOP), reviewing and debugging <strong>100+ students'</strong> code and model-building exercises.</li>
+          <li>Authored rubrics, problem-solving guides, and lab walkthroughs on data preprocessing, model evaluation, and software testing.</li>
+          <li>Performed root-cause analysis on programming errors across four consecutive semesters, earning a <strong>Certificate of Excellence in Teaching Assistantship</strong>.</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-head">
+          <h3>ACM NSysS 2025</h3>
+          <span class="when">Dec 2025</span>
+        </div>
+        <div class="tl-role">Conference Presenter &amp; Published Researcher</div>
+        <ul>
+          <li>Designed a controlled experimental methodology, built Selenium automation, analysed quantitative energy data, and presented to an international technical audience in Sylhet.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="research" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-label"><span class="no">03</span><span class="ln"></span><span class="tag">Published &amp; Under Review</span></div>
+    <h2 class="sec-title">Publications</h2>
+    <div class="pub reveal">
+      <div class="venue">ACM · NSysS 2025 · Sylhet, Bangladesh</div>
+      <h3>Energy-Efficient Web Design: Measuring Impact of Front-end Optimizations</h3>
+      <p class="authors"><b>Jerin Anan Proma</b>, F. T. Zannat, M. S. Aftab, T. A. Tripty, M. S. H. Khan, R. U. Islam, R. A. Tuhin</p>
+      <p class="sm">A controlled empirical study of how image compression, lazy loading, and code minification affect client-side energy use and CO&#8322; emissions — measured with a dual-instrument setup over 24 Selenium-automated browsing sessions. Combined techniques cut whole-device energy by up to 89.8%.</p>
+      <a class="doi" href="https://doi.org/10.1145/3777555.3777561" target="_blank" rel="noopener">DOI: 10.1145/3777555.3777561 →</a>
+
+      <div class="inprep">
+        <div class="lbl">Accepted</div>
+        <div class="row">
+          <span>
+            <b>CytoMIM: In-Domain Masked Pretraining Matches ImageNet Pretraining for Cervical Cancer Detection with Explainability.</b>
+            <span class="aut"><b>Jerin Anan Proma</b>, Jannatul Ferdous Jerin, Maliha Tabassum, Ahmed Wasif Reza — International Conference on Data Mining and Intelligent Systems (ICDMIS 2026); to appear in the conference proceedings, Springer LNNS.</span>
+          </span>
+          <span class="st">accepted</span>
+        </div>
+      </div>
+
+      <div class="inprep">
+        <div class="lbl">Manuscripts Under Review</div>
+        <div class="row">
+          <span>
+            <b>Graph-based EEG Emotion Recognition with Facial Video Fusion on DEAP: Within-Subject Gains and Cross-Subject Limits.</b>
+            <span class="aut"><b>Jerin Anan Proma</b>, Fatema Tuz Zannat, Mohammed Shawqi Aftab, Shamim H. Ripon — submitted to <i>PLOS ONE</i> (PONE-D-26-34442).</span>
+          </span>
+          <span class="st">under review</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="awards" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-label"><span class="no">04</span><span class="ln"></span><span class="tag">Honours</span></div>
+    <h2 class="sec-title">Awards</h2>
+    <div class="awards-grid">
+      <div class="award reveal">
+        <span class="seal">&#9733;</span>
+        <h4>Summa Cum Laude</h4>
+        <div class="yr">2025</div>
+        <p>Graduated with CGPA 3.98/4.00, no course retakes, completing the degree within four years.</p>
+      </div>
+      <div class="award reveal">
+        <span class="seal">&#9670;</span>
+        <h4>100% Merit Scholarship</h4>
+        <div class="yr">2022 — 2025</div>
+        <p>Full tuition-free merit scholarship for A+ in all subjects in both SSC and HSC, maintained throughout the program.</p>
+      </div>
+      <div class="award reveal">
+        <span class="seal">&#10047;</span>
+        <h4>Dean's List Tuition Waiver</h4>
+        <div class="yr">2023 — 2025</div>
+        <p>100% tuition waiver for maintaining CGPA above 3.90 for three consecutive academic years.</p>
+      </div>
+      <div class="award reveal">
+        <span class="seal">&#9998;</span>
+        <h4>Excellence in Teaching</h4>
+        <div class="yr">Fall 2025</div>
+        <p>Certificate of Excellence in Teaching Assistantship from the CSE Department, East West University.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <section id="work">
   <div class="wrap">
-    <div class="sec-label"><span class="no">02</span><span class="ln"></span><span class="tag">Selected Work</span></div>
+    <div class="sec-label"><span class="no">05</span><span class="ln"></span><span class="tag">Selected Work</span></div>
     <h2 class="sec-title">Featured Projects</h2>
 
     <div class="feature">
@@ -347,7 +450,7 @@
 
 <section id="more" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-label"><span class="no">03</span><span class="ln"></span><span class="tag">From the Archive</span></div>
+    <div class="sec-label"><span class="no">06</span><span class="ln"></span><span class="tag">From the Archive</span></div>
     <h2 class="sec-title">More Work</h2>
     <div class="more-grid">
       <div class="mcard reveal">
@@ -373,90 +476,6 @@
         <h4>Cervical Cytology Classification</h4>
         <p>Compared supervised, semi-supervised, and self-supervised learning with ConvNeXt and ViT backbones, using Grad-CAM++ and Attention Rollout for explainability.</p>
         <div class="mtags">ConvNeXt · ViT · Self-Supervised · XAI</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="experience" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-label"><span class="no">04</span><span class="ln"></span><span class="tag">Where I've Been</span></div>
-    <h2 class="sec-title">Experience</h2>
-    <div class="timeline">
-      <div class="tl-item reveal">
-        <div class="tl-head">
-          <h3>East West University</h3>
-          <span class="when">Jan 2024 — Dec 2025</span>
-        </div>
-        <div class="tl-role">Undergraduate Teaching Assistant</div>
-        <ul>
-          <li>Supported <strong>8+ courses</strong> (including Data Mining, Probability &amp; Statistics, and OOP), reviewing and debugging <strong>100+ students'</strong> code and model-building exercises.</li>
-          <li>Authored rubrics, problem-solving guides, and lab walkthroughs on data preprocessing, model evaluation, and software testing.</li>
-          <li>Performed root-cause analysis on programming errors across four consecutive semesters, earning a <strong>Certificate of Excellence in Teaching Assistantship</strong>.</li>
-        </ul>
-      </div>
-      <div class="tl-item reveal">
-        <div class="tl-head">
-          <h3>ACM NSysS 2025</h3>
-          <span class="when">Dec 2025</span>
-        </div>
-        <div class="tl-role">Conference Presenter &amp; Published Researcher</div>
-        <ul>
-          <li>Designed a controlled experimental methodology, built Selenium automation, analysed quantitative energy data, and presented to an international technical audience in Sylhet.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="awards">
-  <div class="wrap">
-    <div class="sec-label"><span class="no">05</span><span class="ln"></span><span class="tag">Honours</span></div>
-    <h2 class="sec-title">Awards</h2>
-    <div class="awards-grid">
-      <div class="award reveal">
-        <span class="seal">&#9733;</span>
-        <h4>Summa Cum Laude</h4>
-        <div class="yr">2025</div>
-        <p>Graduated with CGPA 3.98/4.00, no course retakes, completing the degree within four years.</p>
-      </div>
-      <div class="award reveal">
-        <span class="seal">&#9670;</span>
-        <h4>100% Merit Scholarship</h4>
-        <div class="yr">2022 — 2025</div>
-        <p>Full tuition-free merit scholarship for A+ in all subjects in both SSC and HSC, maintained throughout the program.</p>
-      </div>
-      <div class="award reveal">
-        <span class="seal">&#10047;</span>
-        <h4>Dean's List Tuition Waiver</h4>
-        <div class="yr">2023 — 2025</div>
-        <p>100% tuition waiver for maintaining CGPA above 3.90 for three consecutive academic years.</p>
-      </div>
-      <div class="award reveal">
-        <span class="seal">&#9998;</span>
-        <h4>Excellence in Teaching</h4>
-        <div class="yr">Fall 2025</div>
-        <p>Certificate of Excellence in Teaching Assistantship from the CSE Department, East West University.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="research">
-  <div class="wrap">
-    <div class="sec-label"><span class="no">06</span><span class="ln"></span><span class="tag">Published &amp; In Progress</span></div>
-    <h2 class="sec-title">Research</h2>
-    <div class="pub reveal">
-      <div class="venue">ACM · NSysS 2025 · Sylhet, Bangladesh</div>
-      <h3>Energy-Efficient Web Design: Measuring Impact of Front-end Optimizations</h3>
-      <p class="authors"><b>Jerin Anan Proma</b>, F. T. Zannat, M. S. Aftab, T. A. Tripty, M. S. H. Khan, R. U. Islam, R. A. Tuhin</p>
-      <p class="sm">A controlled empirical study of how image compression, lazy loading, and code minification affect client-side energy use and CO&#8322; emissions — measured with a dual-instrument setup over 24 Selenium-automated browsing sessions. Combined techniques cut whole-device energy by up to 89.8%.</p>
-      <a class="doi" href="https://doi.org/10.1145/3777555.3777561" target="_blank" rel="noopener">DOI: 10.1145/3777555.3777561 →</a>
-
-      <div class="inprep">
-        <div class="lbl">Manuscripts in Preparation</div>
-        <div class="row"><span><b>EEG-Based Multimodal Emotion Recognition</b> — pyramidal GNN fusing EEG and facial video.</span><span class="st">in preparation</span></div>
-        <div class="row"><span><b>Cervical Cytology Classification with XAI</b> — self- and semi-supervised medical imaging.</span><span class="st">in preparation</span></div>
       </div>
     </div>
   </div>
