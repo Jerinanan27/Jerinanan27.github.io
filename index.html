@@ -253,6 +253,11 @@
   .cert .cap{font-size:.8rem;color:var(--ink);margin-top:10px;line-height:1.35}
   .cert .sub{font-size:.7rem;color:var(--muted);margin-top:2px}
   .privacy{font-size:.78rem;color:var(--muted);margin-top:18px;font-style:italic}
+  /* shown only if a certificate image fails to load */
+  .cert.noimg .ph{background:var(--paper-2);border:1px dashed var(--line)}
+  .cert.noimg .ph::after{content:"\2726";font-size:2rem;color:var(--gold)}
+  .cert.noimg img{display:none}
+  .lbmsg{color:#efe6d6;padding:60px 30px;border:1px dashed rgba(255,255,255,.3);text-align:center;font-size:.95rem}
   .acts{margin-top:50px}
   .acts .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:12px 0;border-bottom:1px dashed var(--line)}
   .acts .row:last-child{border-bottom:none}
@@ -675,7 +680,7 @@
         <div class="pfoot">
           <details class="more"><summary>Details</summary>
             <div class="body">
-              <p>Evaluation uses strict trial-level partitioning, leave-one-subject-out testing, and Wilcoxon tests. The paper reports within-subject gains from fusion and the limits that appear when models move across subjects.</p>
+              <p>Evaluation uses strict trial-level partitioning, leave-one-subject-out testing, and Wilcoxon tests. The paper tests how well fusion predicts affect ratings both within each participant and across participants.</p>
               <p>Supervised by Prof. Dr. Shamim H. Ripon.</p>
             </div>
           </details>
@@ -1154,8 +1159,21 @@
     var g=c.dataset.g;gchips.forEach(function(x){x.setAttribute('aria-pressed',x===c)});
     certs.forEach(function(x){x.classList.toggle('hide',g!=='all'&&x.dataset.g!==g);x.classList.add('in')});
   })});
+  // if an image is missing, show a neat placeholder instead of broken alt text
+  certs.forEach(function(c){
+    var im=c.querySelector('img');
+    var bad=function(){c.classList.add('noimg')};
+    im.addEventListener('error',bad);
+    if(im.complete&&im.naturalWidth===0&&im.getAttribute('src'))bad();
+  });
+  var lbImg=$('#lbImg'),lbMsg=document.createElement('div');lbMsg.className='lbmsg';lbMsg.textContent='This certificate image is not available right now.';lbMsg.hidden=true;lbImg.after(lbMsg);
+  lbImg.addEventListener('error',function(){
+    var c=certs[li],thumb='certificates/'+c.dataset.cert+'-thumb.jpg';
+    if(lbImg.src.indexOf('-thumb')===-1){lbImg.src=thumb;}else{lbImg.hidden=true;lbMsg.hidden=false;}
+  });
   function openCert(i){
     li=(i+certs.length)%certs.length;var c=certs[li];
+    lbImg.hidden=false;lbMsg.hidden=true;
     $('#lbImg').src='certificates/'+c.dataset.cert+'.jpg';$('#lbImg').alt=c.querySelector('img').alt;
     $('#lbTitle').textContent=c.dataset.title;$('#lbCap').textContent=c.dataset.caption;
     $('#lbCount').textContent=(li+1)+' / '+certs.length;
