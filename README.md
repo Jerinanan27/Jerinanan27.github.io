@@ -8,21 +8,27 @@ Personal portfolio website of **Jerin Anan Proma**, Computer Science and Enginee
 
 ## What's inside
 
+- **Hero:** an interactive graph that reacts to the cursor, rotating research interests, and animated key numbers
 - **About:** background, research interests, and current role
-- **Education:** B.Sc. at East West University (thesis and supervisor) and HSC
-- **Experience:** Product Owner Trainee at Brain Station 23 PLC, and Undergraduate Teaching Assistant at East West University
-- **Publications:** ACM NSysS 2025, ICDMIS 2026 (Springer LNNS, in press), and a journal manuscript under review at Scientific Reports
-- **Talks:** oral presentations at ICDMIS 2026 and NSysS 2025
-- **Featured Projects:** research and engineering projects, most with live demos
-- **More Work:** additional research and engineering projects
-- **Awards:** academic honours, scholarships, and activities
-- **Skills:** ML/DL, NLP and LLMs, RAG, MLOps, data engineering, testing and fuzzing
+- **Journey:** a clickable year-by-year timeline from 2017 to 2026, linked to certificates
+- **Experience & Education:** Brain Station 23 PLC, teaching assistantship, B.Sc. and HSC
+- **Publications:** ACM NSysS 2025, ICDMIS 2026 (Springer LNNS, in press), and a manuscript under review at Scientific Reports, each with copy-citation and BibTeX buttons
+- **Projects:** filterable by research area or by skill, with expandable details and interactive result comparisons
+- **Credentials:** awards plus a certificate gallery with a full-size viewer (private details are hidden)
+- **Skills:** click a skill to see the projects that use it
+
+Extras: day and night reading modes, a reading progress bar, and quick navigation with `Ctrl K` (or `⌘ K` on a Mac).
 
 ---
 
 ## Tech
 
-Single-file HTML. No frameworks, no build step. Deploys directly via GitHub Pages.
+Plain HTML, CSS, and JavaScript in one file. No frameworks, no build step. Deploys directly via GitHub Pages.
+
+```
+index.html
+certificates/   certificate images and thumbnails
+```
 
 ---
 
